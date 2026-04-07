@@ -1,0 +1,10 @@
+{
+  "best_model": "logistic_regression",
+  "test_accuracy": 0.55,
+  "test_macro_f1": 0.3475,
+  "train_rows": 80,
+  "test_rows": 20,
+  "unique_users_train": 40,
+  "unique_users_test": 10,
+  "target_classes": 12
+}

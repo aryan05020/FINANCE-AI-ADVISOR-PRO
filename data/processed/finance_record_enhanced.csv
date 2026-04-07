@@ -1,0 +1,101 @@
+User_ID,Age,Monthly_Income_INR,Risk_Tolerance,Financial_Goal,Transaction_Date,Category,Amount_INR,Payment_Method,Monthly_Savings_Rate_%,Target_Advisor_Suggestion,Transaction_Month,Transaction_Day,Transaction_Quarter,Savings_Amount_INR,Expense_Income_Ratio,Disposable_Income_Est,Is_Essential_Expense,Risk_Score,Spending_Intensity,Savings_Band
+U101,19,15000,Aggressive,Vacation,2026-03-01,Dining Out,1500,UPI,5,Cut down Dining Out by 20%,3,1,1,750.0,0.1,12750.0,0,2,Low,Low
+U101,19,15000,Aggressive,Vacation,2026-02-15,Entertainment,2000,UPI,5,Cut down Entertainment by 20%,2,15,1,750.0,0.1333,12250.0,0,2,Medium,Low
+U102,21,22000,Moderate,Emergency Fund,2026-03-10,Groceries,3000,UPI,10,Build 3-month emergency fund,3,10,1,2200.0,0.1364,16800.0,1,1,Medium,Low
+U102,21,22000,Moderate,Emergency Fund,2026-01-22,Transport,1500,UPI,10,Build 3-month emergency fund,1,22,1,2200.0,0.0682,18300.0,1,1,Low,Low
+U103,25,65000,Aggressive,Buy a Car,2026-02-28,Rent/Mortgage,18000,Net Banking,20,Start a 5000 SIP in Nifty 50,2,28,1,13000.0,0.2769,34000.0,1,2,High,Medium
+U103,25,65000,Aggressive,Buy a Car,2026-03-12,Dining Out,4500,Credit Card,20,Start a 5000 SIP in Nifty 50,3,12,1,13000.0,0.0692,47500.0,0,2,Low,Medium
+U104,28,55000,Moderate,Debt Payoff,2026-03-05,Shopping,8000,Credit Card,5,High credit card utilization - focus on debt payoff,3,5,1,2750.0,0.1455,44250.0,0,1,Medium,Low
+U104,28,55000,Moderate,Debt Payoff,2026-02-10,Debt Repayment,15000,Net Banking,5,High credit card utilization - focus on debt payoff,2,10,1,2750.0,0.2727,37250.0,1,1,High,Low
+U105,35,120000,Moderate,Retirement,2026-01-15,Groceries,12000,Credit Card,30,On track - maintain current portfolio,1,15,1,36000.0,0.1,72000.0,1,1,Low,High
+U105,35,120000,Moderate,Retirement,2026-03-01,Utilities,4000,Debit Card,30,On track - maintain current portfolio,3,1,1,36000.0,0.0333,80000.0,1,1,Low,High
+U106,45,210000,Conservative,Retirement,2025-12-20,Healthcare,5000,Credit Card,40,Increase debt fund allocation by 10%,12,20,4,84000.0,0.0238,121000.0,1,0,Low,High
+U106,45,210000,Conservative,Retirement,2026-02-14,Education,35000,Net Banking,40,Increase debt fund allocation by 10%,2,14,1,84000.0,0.1667,91000.0,1,0,Medium,High
+U107,55,280000,Conservative,Retirement,2026-03-05,Rent/Mortgage,50000,Net Banking,45,On track - maintain current portfolio,3,5,1,126000.0,0.1786,104000.0,1,0,Medium,High
+U107,55,280000,Conservative,Retirement,2026-01-11,Dining Out,6000,Credit Card,45,On track - maintain current portfolio,1,11,1,126000.0,0.0214,148000.0,0,0,Low,High
+U108,23,45000,Aggressive,Emergency Fund,2026-02-25,Entertainment,3500,UPI,15,Build 3-month emergency fund,2,25,1,6750.0,0.0778,34750.0,0,2,Low,Medium
+U108,23,45000,Aggressive,Emergency Fund,2026-03-15,Transport,2000,UPI,15,Build 3-month emergency fund,3,15,1,6750.0,0.0444,36250.0,1,2,Low,Medium
+U109,30,90000,Aggressive,Vacation,2025-12-25,Dining Out,12000,Credit Card,10,Cut down Dining Out by 20%,12,25,4,9000.0,0.1333,69000.0,0,2,Medium,Low
+U109,30,90000,Aggressive,Vacation,2026-01-30,Transport,8000,Credit Card,10,Cut down Dining Out by 20%,1,30,1,9000.0,0.0889,73000.0,1,2,Low,Low
+U110,26,70000,Aggressive,Buy a Car,2026-02-05,Groceries,6000,UPI,35,Start a 10000 SIP in Midcap Index,2,5,1,24500.0,0.0857,39500.0,1,2,Low,High
+U110,26,70000,Aggressive,Buy a Car,2026-03-02,Rent/Mortgage,20000,Net Banking,35,Start a 10000 SIP in Midcap Index,3,2,1,24500.0,0.2857,25500.0,1,2,High,High
+U111,29,85000,Moderate,Debt Payoff,2026-01-05,Shopping,15000,Credit Card,0,High credit card utilization - focus on debt payoff,1,5,1,0.0,0.1765,70000.0,0,1,Medium,Low
+U111,29,85000,Moderate,Debt Payoff,2026-02-18,Debt Repayment,25000,Net Banking,0,High credit card utilization - focus on debt payoff,2,18,1,0.0,0.2941,60000.0,1,1,High,Low
+U112,40,150000,Conservative,Retirement,2026-03-10,Utilities,6000,Debit Card,25,Increase Fixed Deposit contributions,3,10,1,37500.0,0.04,106500.0,1,0,Low,High
+U112,40,150000,Conservative,Retirement,2026-02-01,Groceries,14000,UPI,25,Increase Fixed Deposit contributions,2,1,1,37500.0,0.0933,98500.0,1,0,Low,High
+U113,20,18000,Aggressive,Emergency Fund,2026-01-15,Dining Out,2500,UPI,5,Cut down Dining Out by 20%,1,15,1,900.0,0.1389,14600.0,0,2,Medium,Low
+U113,20,18000,Aggressive,Emergency Fund,2026-03-08,Transport,1200,UPI,5,Cut down Dining Out by 20%,3,8,1,900.0,0.0667,15900.0,1,2,Low,Low
+U114,33,110000,Aggressive,Buy a Car,2025-12-30,Entertainment,5000,Credit Card,20,Start a 5000 SIP in Nifty 50,12,30,4,22000.0,0.0455,83000.0,0,2,Low,Medium
+U114,33,110000,Aggressive,Buy a Car,2026-02-22,Healthcare,3000,Credit Card,20,Start a 5000 SIP in Nifty 50,2,22,1,22000.0,0.0273,85000.0,1,2,Low,Medium
+U115,50,250000,Moderate,Retirement,2026-01-10,Education,40000,Net Banking,35,On track - maintain current portfolio,1,10,1,87500.0,0.16,122500.0,1,1,Medium,High
+U115,50,250000,Moderate,Retirement,2026-03-14,Rent/Mortgage,60000,Net Banking,35,On track - maintain current portfolio,3,14,1,87500.0,0.24,102500.0,1,1,Medium,High
+U116,22,30000,Aggressive,Vacation,2026-02-11,Shopping,4000,UPI,10,Build 3-month emergency fund,2,11,1,3000.0,0.1333,23000.0,0,2,Medium,Low
+U116,22,30000,Aggressive,Vacation,2026-01-25,Entertainment,3000,UPI,10,Build 3-month emergency fund,1,25,1,3000.0,0.1,24000.0,0,2,Low,Low
+U117,27,60000,Moderate,Emergency Fund,2026-03-03,Groceries,8000,Credit Card,15,Start a 2000 Recurring Deposit,3,3,1,9000.0,0.1333,43000.0,1,1,Medium,Medium
+U117,27,60000,Moderate,Emergency Fund,2025-12-28,Utilities,2500,UPI,15,Start a 2000 Recurring Deposit,12,28,4,9000.0,0.0417,48500.0,1,1,Low,Medium
+U118,38,135000,Conservative,Retirement,2026-02-09,Rent/Mortgage,35000,Net Banking,30,Increase debt fund allocation by 10%,2,9,1,40500.0,0.2593,59500.0,1,0,High,High
+U118,38,135000,Conservative,Retirement,2026-01-05,Healthcare,4500,Debit Card,30,Increase debt fund allocation by 10%,1,5,1,40500.0,0.0333,90000.0,1,0,Low,High
+U119,42,180000,Moderate,Child Education,2026-03-12,Education,55000,Net Banking,25,Start a 10000 SIP in Flexi Cap Fund,3,12,1,45000.0,0.3056,80000.0,1,1,High,High
+U119,42,180000,Moderate,Child Education,2026-02-20,Dining Out,8000,Credit Card,25,Start a 10000 SIP in Flexi Cap Fund,2,20,1,45000.0,0.0444,127000.0,0,1,Low,High
+U120,58,290000,Conservative,Retirement,2026-01-14,Utilities,8000,Net Banking,50,On track - maintain current portfolio,1,14,1,145000.0,0.0276,137000.0,1,0,Low,High
+U120,58,290000,Conservative,Retirement,2026-03-01,Groceries,15000,Credit Card,50,On track - maintain current portfolio,3,1,1,145000.0,0.0517,130000.0,1,0,Low,High
+U121,24,40000,Aggressive,Debt Payoff,2026-02-27,Debt Repayment,12000,Net Banking,5,High credit card utilization - focus on debt payoff,2,27,1,2000.0,0.3,26000.0,1,2,High,Low
+U121,24,40000,Aggressive,Debt Payoff,2026-01-19,Shopping,6000,Credit Card,5,High credit card utilization - focus on debt payoff,1,19,1,2000.0,0.15,32000.0,0,2,Medium,Low
+U122,31,95000,Moderate,Buy a Car,2026-03-09,Transport,4000,UPI,20,Start a 5000 SIP in Nifty 50,3,9,1,19000.0,0.0421,72000.0,1,1,Low,Medium
+U122,31,95000,Moderate,Buy a Car,2026-02-14,Entertainment,7000,Credit Card,20,Start a 5000 SIP in Nifty 50,2,14,1,19000.0,0.0737,69000.0,0,1,Low,Medium
+U123,48,220000,Moderate,Retirement,2026-01-08,Healthcare,12000,Credit Card,40,On track - maintain current portfolio,1,8,1,88000.0,0.0545,120000.0,1,1,Low,High
+U123,48,220000,Moderate,Retirement,2026-03-16,Utilities,9000,Net Banking,40,On track - maintain current portfolio,3,16,1,88000.0,0.0409,123000.0,1,1,Low,High
+U124,19,16000,Moderate,Emergency Fund,2026-02-02,Dining Out,2000,UPI,5,Cut down Dining Out by 20%,2,2,1,800.0,0.125,13200.0,0,1,Medium,Low
+U124,19,16000,Moderate,Emergency Fund,2025-12-22,Transport,1500,Cash,5,Cut down Dining Out by 20%,12,22,4,800.0,0.0938,13700.0,1,1,Low,Low
+U125,36,105000,Aggressive,Retirement,2026-03-05,Groceries,10000,UPI,25,Start a 10000 SIP in Midcap Index,3,5,1,26250.0,0.0952,68750.0,1,2,Low,High
+U125,36,105000,Aggressive,Retirement,2026-01-12,Rent/Mortgage,28000,Net Banking,25,Start a 10000 SIP in Midcap Index,1,12,1,26250.0,0.2667,50750.0,1,2,High,High
+U126,26,75000,Aggressive,Emergency Fund,2026-02-18,Shopping,12000,Credit Card,10,Build 3-month emergency fund,2,18,1,7500.0,0.16,55500.0,0,2,Medium,Low
+U126,26,75000,Aggressive,Emergency Fund,2026-03-01,Dining Out,6000,UPI,10,Build 3-month emergency fund,3,1,1,7500.0,0.08,61500.0,0,2,Low,Low
+U127,52,260000,Conservative,Retirement,2026-01-20,Education,50000,Net Banking,45,Increase Fixed Deposit contributions,1,20,1,117000.0,0.1923,93000.0,1,0,Medium,High
+U127,52,260000,Conservative,Retirement,2026-02-28,Healthcare,8000,Debit Card,45,Increase Fixed Deposit contributions,2,28,1,117000.0,0.0308,135000.0,1,0,Low,High
+U128,29,88000,Moderate,Vacation,2026-03-10,Entertainment,9000,Credit Card,15,Cut down Entertainment by 20%,3,10,1,13200.0,0.1023,65800.0,0,1,Medium,Medium
+U128,29,88000,Moderate,Vacation,2025-12-29,Transport,5000,UPI,15,Cut down Entertainment by 20%,12,29,4,13200.0,0.0568,69800.0,1,1,Low,Medium
+U129,41,165000,Moderate,Retirement,2026-02-05,Rent/Mortgage,40000,Net Banking,30,On track - maintain current portfolio,2,5,1,49500.0,0.2424,75500.0,1,1,Medium,High
+U129,41,165000,Moderate,Retirement,2026-03-15,Groceries,16000,Credit Card,30,On track - maintain current portfolio,3,15,1,49500.0,0.097,99500.0,1,1,Low,High
+U130,23,35000,Aggressive,Buy a Car,2026-01-02,Utilities,3000,UPI,15,Start a 2000 Recurring Deposit,1,2,1,5250.0,0.0857,26750.0,1,2,Low,Medium
+U130,23,35000,Aggressive,Buy a Car,2026-02-25,Dining Out,4000,UPI,15,Start a 2000 Recurring Deposit,2,25,1,5250.0,0.1143,25750.0,0,2,Medium,Medium
+U131,34,115000,Aggressive,Debt Payoff,2026-03-04,Debt Repayment,30000,Net Banking,10,High credit card utilization - focus on debt payoff,3,4,1,11500.0,0.2609,73500.0,1,2,High,Low
+U131,34,115000,Aggressive,Debt Payoff,2026-01-14,Shopping,18000,Credit Card,10,High credit card utilization - focus on debt payoff,1,14,1,11500.0,0.1565,85500.0,0,2,Medium,Low
+U132,47,195000,Conservative,Retirement,2026-02-10,Healthcare,15000,Credit Card,35,Increase debt fund allocation by 10%,2,10,1,68250.0,0.0769,111750.0,1,0,Low,High
+U132,47,195000,Conservative,Retirement,2026-03-08,Utilities,7500,Net Banking,35,Increase debt fund allocation by 10%,3,8,1,68250.0,0.0385,119250.0,1,0,Low,High
+U133,21,20000,Moderate,Emergency Fund,2026-01-28,Groceries,4000,UPI,5,Build 3-month emergency fund,1,28,1,1000.0,0.2,15000.0,1,1,Medium,Low
+U133,21,20000,Moderate,Emergency Fund,2026-02-19,Entertainment,2500,UPI,5,Build 3-month emergency fund,2,19,1,1000.0,0.125,16500.0,0,1,Medium,Low
+U134,39,145000,Moderate,Home Downpayment,2026-03-11,Rent/Mortgage,38000,Net Banking,25,Start a 10000 SIP in Flexi Cap Fund,3,11,1,36250.0,0.2621,70750.0,1,1,High,High
+U134,39,145000,Moderate,Home Downpayment,2026-01-09,Transport,6000,Credit Card,25,Start a 10000 SIP in Flexi Cap Fund,1,9,1,36250.0,0.0414,102750.0,1,1,Low,High
+U135,59,300000,Conservative,Retirement,2026-02-26,Dining Out,15000,Credit Card,50,On track - maintain current portfolio,2,26,1,150000.0,0.05,135000.0,0,0,Low,High
+U135,59,300000,Conservative,Retirement,2025-12-18,Groceries,20000,Debit Card,50,On track - maintain current portfolio,12,18,4,150000.0,0.0667,130000.0,1,0,Low,High
+U136,25,50000,Aggressive,Vacation,2026-03-14,Entertainment,8000,Credit Card,5,Cut down Entertainment by 20%,3,14,1,2500.0,0.16,39500.0,0,2,Medium,Low
+U136,25,50000,Aggressive,Vacation,2026-01-21,Shopping,7000,UPI,5,Cut down Entertainment by 20%,1,21,1,2500.0,0.14,40500.0,0,2,Medium,Low
+U137,32,98000,Moderate,Buy a Car,2026-02-04,Groceries,11000,UPI,20,Start a 5000 SIP in Nifty 50,2,4,1,19600.0,0.1122,67400.0,1,1,Medium,Medium
+U137,32,98000,Moderate,Buy a Car,2026-03-02,Utilities,5000,Net Banking,20,Start a 5000 SIP in Nifty 50,3,2,1,19600.0,0.051,73400.0,1,1,Low,Medium
+U138,44,175000,Aggressive,Retirement,2026-01-11,Education,25000,Net Banking,35,Start a 10000 SIP in Midcap Index,1,11,1,61250.0,0.1429,88750.0,1,2,Medium,High
+U138,44,175000,Aggressive,Retirement,2026-02-22,Rent/Mortgage,45000,Net Banking,35,Start a 10000 SIP in Midcap Index,2,22,1,61250.0,0.2571,68750.0,1,2,High,High
+U139,54,270000,Conservative,Retirement,2026-03-07,Healthcare,9000,Credit Card,45,Increase Fixed Deposit contributions,3,7,1,121500.0,0.0333,139500.0,1,0,Low,High
+U139,54,270000,Conservative,Retirement,2025-12-25,Groceries,18000,UPI,45,Increase Fixed Deposit contributions,12,25,4,121500.0,0.0667,130500.0,1,0,Low,High
+U140,28,68000,Moderate,Emergency Fund,2026-02-15,Debt Repayment,15000,Net Banking,10,Focus on high-interest debt payoff,2,15,1,6800.0,0.2206,46200.0,1,1,Medium,Low
+U140,28,68000,Moderate,Emergency Fund,2026-01-03,Dining Out,5000,Credit Card,10,Focus on high-interest debt payoff,1,3,1,6800.0,0.0735,56200.0,0,1,Low,Low
+U141,37,130000,Aggressive,Retirement,2026-03-16,Transport,8000,Credit Card,25,Start a 10000 SIP in Midcap Index,3,16,1,32500.0,0.0615,89500.0,1,2,Low,High
+U141,37,130000,Aggressive,Retirement,2026-02-08,Entertainment,6000,UPI,25,Start a 10000 SIP in Midcap Index,2,8,1,32500.0,0.0462,91500.0,0,2,Low,High
+U142,49,240000,Moderate,Child Education,2026-01-27,Education,60000,Net Banking,40,On track - maintain current portfolio,1,27,1,96000.0,0.25,84000.0,1,1,Medium,High
+U142,49,240000,Moderate,Child Education,2026-03-06,Rent/Mortgage,55000,Net Banking,40,On track - maintain current portfolio,3,6,1,96000.0,0.2292,89000.0,1,1,Medium,High
+U143,20,15000,Moderate,Buy a Bike,2026-02-12,Shopping,3000,UPI,0,Build 3-month emergency fund,2,12,1,0.0,0.2,12000.0,0,1,Medium,Low
+U143,20,15000,Moderate,Buy a Bike,2025-12-31,Dining Out,2500,Cash,0,Build 3-month emergency fund,12,31,4,0.0,0.1667,12500.0,0,1,Medium,Low
+U144,30,82000,Aggressive,Vacation,2026-03-09,Groceries,9000,UPI,15,Start a 5000 SIP in Nifty 50,3,9,1,12300.0,0.1098,60700.0,1,2,Medium,Medium
+U144,30,82000,Aggressive,Vacation,2026-01-06,Utilities,4500,Net Banking,15,Start a 5000 SIP in Nifty 50,1,6,1,12300.0,0.0549,65200.0,1,2,Low,Medium
+U145,43,155000,Conservative,Retirement,2026-02-21,Healthcare,11000,Credit Card,30,Increase debt fund allocation by 10%,2,21,1,46500.0,0.071,97500.0,1,0,Low,High
+U145,43,155000,Conservative,Retirement,2026-03-13,Transport,7000,Debit Card,30,Increase debt fund allocation by 10%,3,13,1,46500.0,0.0452,101500.0,1,0,Low,High
+U146,27,62000,Aggressive,Debt Payoff,2026-01-18,Debt Repayment,20000,Net Banking,5,High credit card utilization - focus on debt payoff,1,18,1,3100.0,0.3226,38900.0,1,2,High,Low
+U146,27,62000,Aggressive,Debt Payoff,2026-02-11,Shopping,10000,Credit Card,5,High credit card utilization - focus on debt payoff,2,11,1,3100.0,0.1613,48900.0,0,2,Medium,Low
+U147,56,285000,Conservative,Retirement,2026-03-03,Groceries,19000,UPI,45,On track - maintain current portfolio,3,3,1,128250.0,0.0667,137750.0,1,0,Low,High
+U147,56,285000,Conservative,Retirement,2025-12-21,Utilities,8500,Net Banking,45,On track - maintain current portfolio,12,21,4,128250.0,0.0298,148250.0,1,0,Low,High
+U148,33,108000,Moderate,Emergency Fund,2026-02-24,Rent/Mortgage,32000,Net Banking,20,Build 3-month emergency fund,2,24,1,21600.0,0.2963,54400.0,1,1,High,Medium
+U148,33,108000,Moderate,Emergency Fund,2026-01-04,Dining Out,9000,Credit Card,20,Build 3-month emergency fund,1,4,1,21600.0,0.0833,77400.0,0,1,Low,Medium
+U149,46,205000,Aggressive,Retirement,2026-03-12,Education,45000,Net Banking,35,Start a 10000 SIP in Flexi Cap Fund,3,12,1,71750.0,0.2195,88250.0,1,2,Medium,High
+U149,46,205000,Aggressive,Retirement,2026-02-16,Entertainment,12000,Credit Card,35,Start a 10000 SIP in Flexi Cap Fund,2,16,1,71750.0,0.0585,121250.0,0,2,Low,High
+U150,22,28000,Moderate,Buy a Car,2026-01-10,Transport,3500,UPI,10,Start a 2000 Recurring Deposit,1,10,1,2800.0,0.125,21700.0,1,1,Medium,Low
+U150,22,28000,Moderate,Buy a Car,2026-03-01,Shopping,5000,UPI,10,Start a 2000 Recurring Deposit,3,1,1,2800.0,0.1786,20200.0,0,1,Medium,Low

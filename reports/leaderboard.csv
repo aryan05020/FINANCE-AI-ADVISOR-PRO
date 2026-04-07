@@ -1,0 +1,4 @@
+model,cv_macro_f1_mean,cv_macro_f1_std
+logistic_regression,0.3647,0.092
+extra_trees,0.3395,0.0469
+random_forest,0.2905,0.0628
